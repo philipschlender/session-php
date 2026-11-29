@@ -175,4 +175,14 @@ class SessionServiceTest extends TestCase
 
         $this->sessionService->destroySession();
     }
+
+    public function testEndSession(): void
+    {
+        $this->markTestSkipped();
+    }
+
+    public function testEndSessionSessionNotStarted(): void
+    {
+        $this->markTestSkipped();
+    }
 }
