@@ -59,4 +59,9 @@ interface SessionServiceInterface
      * @throws SessionException
      */
     public function destroySession(): void;
+
+    /**
+     * @throws SessionException
+     */
+    public function endSession(): void;
 }

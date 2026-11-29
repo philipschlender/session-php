@@ -141,6 +141,20 @@ class SessionService implements SessionServiceInterface
         }
     }
 
+    /**
+     * @throws SessionException
+     */
+    public function endSession(): void
+    {
+        if (!$this->isStarted()) {
+            return;
+        }
+
+        if (!session_write_close()) {
+            throw new SessionException('Failed to end the session.');
+        }
+    }
+
     protected function configure(): void
     {
         ini_set('session.cookie_httponly', '1');
